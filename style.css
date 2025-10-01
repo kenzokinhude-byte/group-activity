@@ -1,0 +1,25 @@
+/* This is a basic CSS file (cascading style sheet) */
+
+/* Styles the entire body of the page */
+body {
+    font-family: Arial, sans-serif; /* Sets a readable font */
+    background-color: #f4f4f9; /* A very light gray background */
+    color: #333; /* Dark gray text color */
+    margin: 20px; /* Adds space around the entire content */
+    padding: 0;
+}
+
+/* Styles the main heading (h1) */
+h1 {
+    color: #007bff; /* A blue color for the heading */
+    text-align: center; /* Centers the heading text */
+    border-bottom: 2px solid #007bff; /* Adds a blue line under the heading */
+    padding-bottom: 10px;
+}
+
+/* Styles all paragraphs (p) */
+p {
+    line-height: 1.6; /* Improves readability by increasing line spacing */
+    max-width: 600px; /* Limits paragraph width for better reading flow */
+    margin: 15px auto; /* Centers the paragraph on the page */
+}
